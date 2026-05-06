@@ -1,0 +1,46 @@
+Functions
+
+Functions are blocks of reusable code that perform a specific task. They help in organizing code, making it more readable, and reducing repetition.
+
+In Python, functions are defined using the 'def' keyword.
+
+Example:
+def greet():
+    print("Hello, World!")
+
+Calling a function:
+greet()
+
+Functions can take inputs called parameters.
+
+Example:
+def greet(name):
+    print("Hello", name)
+
+greet("John")
+
+Functions can also return values using the 'return' statement.
+
+Example:
+def add(a, b):
+    return a + b
+
+result = add(5, 3)
+
+Types of Functions
+
+1. Built-in Functions:
+Python provides many built-in functions like print(), len(), and input().
+
+2. User-defined Functions:
+These are functions created by the programmer using 'def'.
+
+3. Lambda Functions:
+These are small anonymous functions defined using the 'lambda' keyword.
+
+Example:
+square = lambda x: x * x
+
+Why Functions are Important
+
+Functions make code reusable, easier to debug, and more organized. They are a core concept in programming and are widely used in all real-world applications.

@@ -1,0 +1,29 @@
+Data Types in Python
+
+In Python, data types define the type of value a variable can hold. Every value in Python belongs to a specific data type. Understanding data types is essential for writing correct and efficient programs.
+
+The most commonly used data types in Python include integers, floats, strings, and booleans.
+
+Integers are whole numbers without a decimal point. Examples include 1, 10, -5, and 1000. Integers are used for counting and indexing.
+
+Floats are numbers that contain a decimal point. Examples include 3.14, -0.5, and 2.0. Floats are used when precision is needed, such as in scientific calculations.
+
+Strings are sequences of characters enclosed in quotes. These quotes can be single or double quotes. Examples include "Hello", "Python", and "123". Strings are used to store text data.
+
+Booleans represent truth values. There are only two boolean values: True and False. These are used in decision making and logical operations.
+
+Python is a dynamically typed language, which means you do not need to declare the type of a variable explicitly. The type is automatically determined at runtime.
+
+You can check the data type of a variable using the type() function. For example, type(5) will return int, and type("Hello") will return str.
+
+Type conversion is the process of converting one data type into another. For example, you can convert an integer to a string using str(), or a string to an integer using int().
+
+Lists are used to store multiple values in a single variable. A list is ordered and mutable, meaning it can be changed after creation. Example: [1, 2, 3].
+
+Tuples are similar to lists but are immutable. This means their values cannot be changed after creation. Example: (1, 2, 3).
+
+Dictionaries store data in key-value pairs. Each key is unique and maps to a value. Example: {"name": "John", "age": 25}.
+
+Sets are unordered collections of unique elements. They do not allow duplicate values. Example: {1, 2, 3}.
+
+Understanding data types helps programmers choose the right kind of data structure and avoid errors in their programs.

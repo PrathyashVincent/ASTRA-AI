@@ -1,0 +1,74 @@
+.navbar {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #7c3aed, #22d3ee);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links span {
+  color: #1a1a2e;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.nav-links span:hover {
+  color: #7c3aed;
+}
+
+.nav-links button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.login-btn {
+  background: linear-gradient(90deg, #7c3aed, #4f46e5);
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.6);
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+}
+
+.logout-btn {
+  background: linear-gradient(90deg, #ef4444, #dc2626);
+}
+
+.logout-btn:hover {
+  transform: scale(1.05);
+}
+
+
+

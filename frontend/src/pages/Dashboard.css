@@ -1,0 +1,154 @@
+.dashboard {
+  padding: 40px;
+  color: #1a1a2e;
+  text-align: center;
+  background: linear-gradient(135deg, #f5f0ff, #f0f9ff);
+  min-height: calc(100vh - 70px);
+}
+
+.dashboard h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #7c3aed, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dashboard h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.stats {
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stats h3 {
+  color: #1a1a2e;
+  font-size: 18px;
+  margin: 0;
+  background: rgba(124, 58, 237, 0.05);
+  padding: 15px 25px;
+  border-radius: 10px;
+  border: 1px solid rgba(124, 58, 237, 0.2);
+}
+
+/* Progress Chart */
+.progress-chart {
+  background: rgba(124, 58, 237, 0.05);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.progress-chart h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #7c3aed, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.chart-container {
+  overflow-x: auto;
+  padding: 20px 0;
+}
+
+.chart-wrapper {
+  display: flex;
+  gap: 15px;
+  min-width: 100%;
+  justify-content: center;
+  align-items: flex-end;
+  height: 250px;
+}
+
+.chart-bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  width: 50px;
+}
+
+.bar-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #7c3aed;
+}
+
+.bar-container {
+  width: 40px;
+  height: 180px;
+  background: rgba(200, 200, 200, 0.2);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border-radius: 4px 4px 0 0;
+  position: relative;
+}
+
+.bar.completed {
+  background: linear-gradient(180deg, #7c3aed, #4f46e5);
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.4);
+}
+
+.bar.pending {
+  background: rgba(124, 58, 237, 0.2);
+}
+
+.bar-value {
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.levels-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.level-card {
+  padding: 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  backdrop-filter: blur(10px);
+}
+
+.level-card.unlocked {
+  background: linear-gradient(135deg, #7c3aed, #4f46e5);
+  color: white;
+}
+
+.level-card.locked {
+  background: rgba(124, 58, 237, 0.1);
+  color: #999;
+  cursor: not-allowed;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+.level-card:hover.unlocked {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(124, 58, 237, 0.4);
+}

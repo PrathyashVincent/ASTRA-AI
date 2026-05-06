@@ -1,0 +1,144 @@
+.lesson-container {
+  padding: 40px;
+  color: #1a1a2e;
+  background: linear-gradient(135deg, #f5f0ff, #f0f9ff);
+  min-height: calc(100vh - 70px);
+  font-family: "Poppins", sans-serif;
+}
+
+.lesson-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #7c3aed, #22d3ee);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lesson-content {
+  max-width: 900px;
+  line-height: 1.8;
+  font-size: 18px;
+  background: rgba(124, 58, 237, 0.05);
+  padding: 25px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(124, 58, 237, 0.2);
+  color: #1a1a2e;
+}
+
+.lesson-content p {
+  margin-bottom: 16px;
+}
+
+.start-quiz-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #7c3aed, #4f46e5);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.6);
+}
+
+.start-quiz-btn:hover {
+  transform: scale(1.05);
+}
+
+/* 📚 Lesson Header with Difficulty */
+.lesson-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.difficulty-badge {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.1), rgba(79, 70, 229, 0.1));
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  font-weight: 600;
+  font-size: 14px;
+  color: #7c3aed;
+}
+
+/* ❌ Error Message in Lesson */
+.lesson-container .error-message {
+  background: #fee;
+  padding: 30px;
+  border-radius: 12px;
+  border-left: 4px solid #ef4444;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.lesson-container .error-message h2 {
+  color: #dc2626;
+  margin-bottom: 15px;
+}
+
+.lesson-container .error-message button {
+  padding: 10px 20px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.lesson-container .error-message button:hover {
+  background: #dc2626;
+}
+
+.button-group {
+  display: flex;
+  gap: 16px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.button-group .start-quiz-btn {
+  flex: 1;
+  min-width: 220px;
+  padding: 16px 24px;
+  font-size: 18px;
+}
+
+.button-group .back-btn {
+  flex: none;
+  min-width: 190px;
+  padding: 16px 24px;
+  font-size: 18px;
+  background: #334155;
+  color: white;
+  box-shadow: 0 0 10px rgba(51, 65, 85, 0.3);
+}
+
+.button-group .start-quiz-btn {
+  background: linear-gradient(90deg, #7c3aed, #4f46e5);
+  color: white;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.6);
+}
+
+.button-group .start-quiz-btn:hover {
+  transform: scale(1.03);
+}
+
+.button-group .back-btn {
+  background: #334155;
+  color: white;
+  box-shadow: 0 0 10px rgba(51, 65, 85, 0.3);
+}
+
+.button-group .back-btn:hover {
+  transform: scale(1.03);
+}
